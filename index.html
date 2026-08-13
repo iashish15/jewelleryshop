@@ -1,0 +1,1270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Khushi Jewellers</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+
+  <body>
+    <!-- SECTION 1: NAVBAR-->
+    <!--HEADER -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          <!-- Mobile Button -->
+          <button class="mobile-toggle" id="mobileToggle">
+            <i class="bi bi-list"></i>
+          </button>
+          <a href="#" class="logo">KHUSHI GEMS<span>.</span> </a>
+          <!-- Desktop Navigation -->
+          <nav class="main-nav">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#" class="nav-link menu-trigger">
+                  Jewellery
+                  <i class="bi bi-chevron-down nav-arrow"></i>
+                </a>
+
+                <div class="dropdown-menu-custom">
+                  <div class="container menu-content">
+                    <div class="row">
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Shop Jewellery</h6>
+
+                        <ul class="menu-list">
+                          <li><a href="#">Rings</a></li>
+                          <li><a href="#">Earrings</a></li>
+                          <li><a href="#">Necklaces</a></li>
+                          <li><a href="#">Bracelets</a></li>
+                          <li><a href="#">Bangles</a></li>
+                        </ul>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">By Style</h6>
+
+                        <ul class="menu-list">
+                          <li><a href="#">Minimal</a></li>
+                          <li><a href="#">Classic</a></li>
+                          <li><a href="#">Statement</a></li>
+                          <li><a href="#">Modern</a></li>
+                        </ul>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">By Occasion</h6>
+
+                        <ul class="menu-list">
+                          <li><a href="#">Everyday</a></li>
+                          <li><a href="#">Wedding</a></li>
+                          <li><a href="#">Party Wear</a></li>
+                          <li><a href="#">Gifting</a></li>
+                        </ul>
+                      </div>
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">By Metal</h6>
+                        <ul class="menu-list">
+                          <li><a href="#">Gold</a></li>
+                          <li><a href="#">White Gold</a></li>
+                          <li><a href="#">Rose Gold</a></li>
+                          <li><a href="#">Silver</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!--2. MEGA MENU - LEFT ICON -->
+
+              <li class="nav-item">
+                <a href="#" class="nav-link menu-trigger">
+                  Collections
+                  <i class="bi bi-chevron-down nav-arrow"></i>
+                </a>
+
+                <div class="dropdown-menu-custom">
+                  <div class="container menu-content">
+                    <div class="row">
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Signature</h6>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-stars"></i>
+                          <span>Eternity</span>
+                        </a>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-gem"></i>
+                          <span>Aura</span>
+                        </a>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-heart"></i>
+                          <span>Celeste</span>
+                        </a>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-circle"></i>
+                          <span>Muse</span>
+                        </a>
+                      </div>
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Occasion</h6>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-flower1"></i>
+                          <span>Wedding</span>
+                        </a>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-gift"></i>
+                          <span>Gifting</span>
+                        </a>
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-calendar-heart"></i>
+                          <span>Anniversary</span>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Explore</h6>
+
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-fire"></i>
+                          <span>Trending</span>
+                        </a>
+
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-lightning"></i>
+                          <span>New Collection</span>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">More</h6>
+
+                        <a href="#" class="icon-menu-item">
+                          <i class="bi bi-grid"></i>
+                          <span>View All Collections</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!--3. MEGA MENU - RIGHT ICON -->
+
+              <li class="nav-item">
+                <a href="#" class="nav-link menu-trigger">
+                  Diamonds
+                  <i class="bi bi-chevron-down nav-arrow"></i>
+                </a>
+
+                <div class="dropdown-menu-custom">
+                  <div class="container menu-content">
+                    <div class="row">
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Diamond Jewellery</h6>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Rings</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Earrings</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Necklaces</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Bracelets</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Diamond Shapes</h6>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Round</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Oval</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Princess</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Emerald</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Diamond Guide</h6>
+
+                        <a href="#" class="right-icon-item">
+                          <span>The 4Cs</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Certification</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Care</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <h6 class="menu-heading">Discover</h6>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Diamond Collection</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                        <a href="#" class="right-icon-item">
+                          <span>Best Sellers</span>
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!--4. MEGA MENU - IMAGE -->
+
+              <li class="nav-item">
+                <a href="#" class="nav-link menu-trigger">
+                  New In
+                  <i class="bi bi-chevron-down nav-arrow"></i>
+                </a>
+
+                <div class="dropdown-menu-custom">
+                  <div class="container menu-content">
+                    <div class="row g-4">
+                      <div class="col-lg-3">
+                        <a href="#" class="image-card">
+                          <img
+                            src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80"
+                            alt="Rings"
+                          />
+
+                          <span class="image-card-title"> New Rings </span>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <a href="#" class="image-card">
+                          <img
+                            src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80"
+                            alt="Earrings"
+                          />
+
+                          <span class="image-card-title"> New Earrings </span>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <a href="#" class="image-card">
+                          <img
+                            src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=600&q=80"
+                            alt="Necklaces"
+                          />
+
+                          <span class="image-card-title"> New Necklaces </span>
+                        </a>
+                      </div>
+
+                      <div class="col-lg-3">
+                        <a href="#" class="image-card">
+                          <img
+                            src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=600&q=80"
+                            alt="Bracelets"
+                          />
+
+                          <span class="image-card-title"> New Bracelets </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!--5. SIMPLE DROPDOWN -->
+
+              <li class="nav-item simple-dropdown">
+                <a href="#" class="nav-link dropdown-trigger">
+                  More
+                  <i class="bi bi-chevron-down nav-arrow"></i>
+                </a>
+
+                <div class="simple-dropdown-menu">
+                  <a href="#">About Us</a>
+                  <a href="#">Our Story</a>
+                  <a href="#">Contact</a>
+                  <a href="#">Store Locator</a>
+                  <a href="#">Care Guide</a>
+                </div>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <!--MOBILE MENU-->
+
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-item">
+          <button class="mobile-button">
+            Jewellery
+            <i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="mobile-content">
+            <div class="mobile-content-inner">
+              <a href="#">Rings</a>
+              <a href="#">Earrings</a>
+              <a href="#">Necklaces</a>
+              <a href="#">Bracelets</a>
+              <a href="#">Bangles</a>
+              <a href="#">Gold Jewellery</a>
+              <a href="#">Silver Jewellery</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <button class="mobile-button">
+            Collections
+            <i class="bi bi-chevron-down"></i>
+          </button>
+
+          <div class="mobile-content">
+            <div class="mobile-content-inner">
+              <a href="#">Eternity</a>
+              <a href="#">Aura</a>
+              <a href="#">Celeste</a>
+              <a href="#">Muse</a>
+              <a href="#">Wedding</a>
+              <a href="#">Gifting</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <button class="mobile-button">
+            Diamonds
+            <i class="bi bi-chevron-down"></i>
+          </button>
+
+          <div class="mobile-content">
+            <div class="mobile-content-inner">
+              <a href="#">Diamond Rings</a>
+              <a href="#">Diamond Earrings</a>
+              <a href="#">Diamond Necklaces</a>
+              <a href="#">Round Diamonds</a>
+              <a href="#">Oval Diamonds</a>
+              <a href="#">The 4Cs</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-item">
+          <button class="mobile-button">
+            New In
+            <i class="bi bi-chevron-down"></i>
+          </button>
+
+          <div class="mobile-content">
+            <div class="mobile-content-inner">
+              <a href="#">New Rings</a>
+              <a href="#">New Earrings</a>
+              <a href="#">New Necklaces</a>
+              <a href="#">New Bracelets</a>
+              <a href="#">Trending Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-item">
+          <button class="mobile-button">
+            More
+            <i class="bi bi-chevron-down"></i>
+          </button>
+
+          <div class="mobile-content">
+            <div class="mobile-content-inner">
+              <a href="#">About Us</a>
+              <a href="#">Our Story</a>
+              <a href="#">Contact</a>
+              <a href="#">Store Locator</a>
+              <a href="#">Care Guide</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION 2: HERO SLIDER  -->
+      <section class="hero-section">
+        <div
+          id="jewelleryCarousel"
+          class="carousel slide carousel-fade"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img
+                src="./assests/images/hero/diamond-studs-ring.jpg"
+                class="hero-image"
+                alt="Luxury jewellery collection"
+              />
+              <div class="hero-overlay"></div>
+
+              <div class="hero-content">
+                <div class="container">
+                  <div class="hero-text">
+                    <span class="hero-subtitle"> New Collection </span>
+                    <h1>
+                      Jewellery That<br />
+                      Tells Your Story
+                    </h1>
+                    <p>
+                      Discover timeless pieces crafted for your most beautiful
+                      moments.
+                    </p>
+                    <a href="#" class="hero-btn">
+                      Explore Collection
+                      <span>→</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img
+                src="./assests/images/hero/engagement.jpg"
+                class="hero-image"
+                alt="Diamond jewellery"
+              />
+              <div class="hero-overlay"></div>
+              <div class="hero-content">
+                <div class="container">
+                  <div class="hero-text">
+                    <span class="hero-subtitle"> Timeless Diamonds </span>
+                    <h1>A Little More<br />Brilliance</h1>
+                    <p>
+                      Elegant diamond jewellery designed to shine for a
+                      lifetime.
+                    </p>
+                    <a href="#" class="hero-btn">
+                      Discover Diamonds
+                      <span>→</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img
+                src="./assests/images/hero/jadau-polki-set.avif"
+                class="hero-image"
+                alt="Gold jewellery"
+              />
+              <div class="hero-overlay"></div>
+              <div class="hero-content">
+                <div class="container">
+                  <div class="hero-text">
+                    <span class="hero-subtitle"> Crafted With Love </span>
+                    <h1>Made For<br />Every Moment</h1>
+                    <p>
+                      Discover refined gold jewellery made to celebrate you.
+                    </p>
+                    <a href="#" class="hero-btn">
+                      Shop Jewellery
+                      <span>→</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#jewelleryCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"> </span>
+            <span class="visually-hidden"> Previous </span>
+          </button>
+
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#jewelleryCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"> </span>
+
+            <span class="visually-hidden"> Next </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION 3 CATEGORIES -->
+
+      <section class="category-section">
+        <div class="container">
+          <div class="category-heading text-center">
+            <span>CURATED FOR YOU</span>
+            <h2>Shop by Category</h2>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/necklaces.jpg"
+                    alt="Necklaces"
+                  />
+                </div>
+
+                <h3>Necklaces</h3>
+              </a>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/earings.jpg"
+                    alt="Earrings"
+                  />
+                </div>
+
+                <h3>Earrings</h3>
+              </a>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/pendants.jpg"
+                    alt="Pendants"
+                  />
+                </div>
+                <h3>Pendants</h3>
+              </a>
+            </div>
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/rings.jpg"
+                    alt="Rings"
+                  />
+                </div>
+                <h3>Rings</h3>
+              </a>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/bangels.jpg"
+                    alt="Bangles"
+                  />
+                </div>
+                <h3>Bangles</h3>
+              </a>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/chokers.jpg"
+                    alt="Chokers"
+                  />
+                </div>
+
+                <h3>Chokers</h3>
+              </a>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/maang-tika.jpg"
+                    alt="Maang Tikka"
+                  />
+                </div>
+
+                <h3>Maang Tikka</h3>
+              </a>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 category-col">
+              <a href="#" class="category-card">
+                <div class="category-image">
+                  <img
+                    src="./assests/images/categories/diamonds.jpg"
+                    alt="Diamond"
+                  />
+                </div>
+                <h3>Diamond</h3>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: BESTSELLERS -->
+
+      <section class="bestseller-section">
+        <div class="container">
+          <div class="section-heading text-center">
+            <span>OUR BESTSELLERS</span>
+            <h2>Timeless pieces, handcrafted with love</h2>
+          </div>
+
+          <div
+            id="bestsellerCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner" id="bestsellerSlides"></div>
+
+            <button
+              class="carousel-control-prev product-control"
+              type="button"
+              data-bs-target="#bestsellerCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+
+            <button
+              class="carousel-control-next product-control"
+              type="button"
+              data-bs-target="#bestsellerCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 5: OUR STORY -->
+
+      <section class="story-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-12 col-lg-6">
+              <div class="story-image">
+                <img
+                  src="./assests/images/our-story/our-story.jpg"
+                  alt="Jewellery craftsmanship"
+                />
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="story-content">
+                <span class="story-label">OUR STORY</span>
+                <h2>
+                  Jewellery with a story,
+                  <em>crafted to last.</em>
+                </h2>
+                <div class="story-line"></div>
+                <p>
+                  What started as a small family jewellery counter has grown
+                  into a trusted name for timeless handcrafted pieces.
+                </p>
+                <p>
+                  Every creation brings together traditional craftsmanship,
+                  carefully selected materials and a love for details that never
+                  goes out of style.
+                </p>
+                <div class="row story-stats g-3">
+                  <div class="col-4">
+                    <div class="story-stat">
+                      <strong>25+</strong>
+                      <span>Years of<br />Craftsmanship</span>
+                    </div>
+                  </div>
+
+                  <div class="col-4">
+                    <div class="story-stat">
+                      <strong>3</strong>
+                      <span>Generations<br />of Artisans</span>
+                    </div>
+                  </div>
+
+                  <div class="col-4">
+                    <div class="story-stat">
+                      <strong>10K+</strong>
+                      <span>Happy<br />Customers</span>
+                    </div>
+                  </div>
+                </div>
+
+                <a href="#" class="story-link">
+                  Discover our journey
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 6: MARQUEE -->
+
+      <section class="stats-marquee">
+        <div class="container-fluid px-0">
+          <div class="stats-track">
+            <div class="stats-group">
+              <div class="stat-item">
+                <strong>25+</strong>
+                <span>YEARS OF LEGACY</span>
+              </div>
+              <div class="stat-item">
+                <strong>50K+</strong>
+                <span>HAPPY CUSTOMERS</span>
+              </div>
+              <div class="stat-item">
+                <strong>120+</strong>
+                <span>MASTER ARTISANS</span>
+              </div>
+              <div class="stat-item">
+                <strong>12+</strong>
+                <span>CITIES REACHED</span>
+              </div>
+            </div>
+            <div class="stats-group">
+              <div class="stat-item">
+                <strong>25+</strong>
+                <span>YEARS OF LEGACY</span>
+              </div>
+              <div class="stat-item">
+                <strong>50K+</strong>
+                <span>HAPPY CUSTOMERS</span>
+              </div>
+              <div class="stat-item">
+                <strong>120+</strong>
+                <span>MASTER ARTISANS</span>
+              </div>
+              <div class="stat-item">
+                <strong>12+</strong>
+                <span>CITIES REACHED</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: EXHIBITIONS -->
+
+      <section class="exhibition-section">
+        <div class="container">
+          <div class="section-heading text-center">
+            <span>MEET US IN PERSON</span>
+            <h2>Upcoming Exhibitions</h2>
+          </div>
+          <div class="row g-4 exhibition-grid">
+            <div class="col-12 col-lg-6">
+              <div class="exhibition-card exhibition-large">
+                <img
+                  src="./assests/images/upcoming-exhibitions/mumbai-exhibition.jpg"
+                  alt="Mumbai Exhibition"
+                />
+
+                <div class="exhibition-overlay">
+                  <div class="exhibition-content">
+                    <span class="exhibition-date">14–16 AUG</span>
+                    <h3>Mumbai</h3>
+                    <p>Taj Lands End</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="row g-4">
+                <div class="col-12 col-md-6">
+                  <div class="exhibition-card">
+                    <img
+                      src="./assests/images/upcoming-exhibitions/delhi-exhibition.jpg"
+                      alt="Delhi Exhibition"
+                    />
+                    <div class="exhibition-overlay">
+                      <div class="exhibition-content">
+                        <span class="exhibition-date">22–24 AUG</span>
+                        <h3>Delhi</h3>
+                        <p>The Leela Palace</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <div class="exhibition-card">
+                    <img
+                      src="./assests/images/upcoming-exhibitions/hyderabad-exhibition.jpg"
+                      alt="Hyderabad Exhibition"
+                    />
+
+                    <div class="exhibition-overlay">
+                      <div class="exhibition-content">
+                        <span class="exhibition-date">02–04 SEP</span>
+                        <h3>Hyderabad</h3>
+                        <p>Taj Falaknuma</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <div class="exhibition-card">
+                    <img
+                      src="./assests/images/upcoming-exhibitions/dubai-exhibition.jpg"
+                      alt="Dubai Exhibition"
+                    />
+
+                    <div class="exhibition-overlay">
+                      <div class="exhibition-content">
+                        <span class="exhibition-date">18–20 SEP</span>
+                        <h3>Dubai</h3>
+                        <p>Jumeirah Emirates Towers</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <div class="exhibition-card">
+                    <img
+                      src="./assests/images/upcoming-exhibitions/chandigarh-exhibition.jpg"
+                      alt="Chandigarh Exhibition"
+                    />
+
+                    <div class="exhibition-overlay">
+                      <div class="exhibition-content">
+                        <span class="exhibition-date">05–07 OCT</span>
+                        <h3>Chandigarh</h3>
+                        <p>JW Marriott</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: FEATURES -->
+
+      <section class="features-section">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-patch-check"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Certified & Hallmarked</h3>
+                  <p>
+                    Every gold and diamond piece ships with BIS hallmark &
+                    authenticity certificate.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-hand-index-thumb"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Handcrafted in Jaipur</h3>
+                  <p>
+                    Made by third-generation artisans in our own Johari Bazar
+                    workshop.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-globe2"></i>
+                </div>
+
+                <div class="feature-content">
+                  <h3>Worldwide Shipping</h3>
+                  <p>
+                    Secure, insured delivery across India and internationally.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="bi bi-arrow-counterclockwise"></i>
+                </div>
+
+                <div class="feature-content">
+                  <h3>Easy Returns</h3>
+                  <p>
+                    7-day hassle-free returns and exchange on all purchases.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: CUSTOMER REVIEWS -->
+
+      <section class="reviews-section">
+        <div class="container">
+          <div class="reviews-heading text-center">
+            <span>CUSTOMER LOVE</span>
+            <h2>What Our Customers Say</h2>
+            <p>
+              Loved by customers who appreciate timeless jewellery and
+              thoughtful craftsmanship.
+            </p>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-9 col-xl-8">
+              <div class="review-card">
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+
+                <div class="review-stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                </div>
+
+                <div class="review-content" id="reviewContent">
+                  <p id="reviewText"></p>
+
+                  <div class="customer-info">
+                    <div class="customer-icon">
+                      <i class="bi bi-person"></i>
+                    </div>
+
+                    <div class="customer-details">
+                      <h6 id="reviewName"></h6>
+                      <span id="reviewLocation"></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="review-controls">
+                  <button
+                    type="button"
+                    class="review-btn"
+                    id="reviewPrev"
+                    aria-label="Previous review"
+                  >
+                    <i class="bi bi-arrow-left"></i>
+                  </button>
+                  <div class="review-indicators" id="reviewIndicators"></div>
+                  <button
+                    type="button"
+                    class="review-btn"
+                    id="reviewNext"
+                    aria-label="Next review"
+                  >
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: NEWSLETTER -->
+
+      <section class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-box">
+            <div class="row align-items-center g-4">
+              <!-- Content -->
+              <div class="col-12 col-lg-5">
+                <div class="newsletter-content">
+                  <span class="section-label">STAY IN TOUCH</span>
+
+                  <h2>Join the Inner Circle</h2>
+
+                  <p>
+                    Be the first to know about new collections, exhibition
+                    dates, and members-only previews.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Newsletter Form -->
+              <div class="col-12 col-lg-7">
+                <div class="newsletter-form">
+                  <div class="mail-icon">
+                    <i class="bi bi-envelope"></i>
+                  </div>
+
+                  <span class="form-label">EXCLUSIVE UPDATES</span>
+
+                  <h3>Something beautiful is on its way.</h3>
+
+                  <form>
+                    <div class="input-group">
+                      <span class="input-group-text">
+                        <i class="bi bi-envelope"></i>
+                      </span>
+
+                      <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Your email address"
+                        required
+                      />
+
+                      <button type="submit" class="subscribe-btn">
+                        Subscribe
+                        <i class="bi bi-arrow-up-right"></i>
+                      </button>
+                    </div>
+                  </form>
+
+                  <small>
+                    By subscribing, you agree to receive updates from Khushi
+                    Gems.
+                  </small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 11: INSTAGRAM -->
+
+      <section class="instagram-section">
+        <div class="container-fluid px-0">
+          <div class="instagram-heading text-center">
+            <span>
+              <i class="bi bi-instagram"></i>
+              OUR INSTAGRAM
+            </span>
+            <h2>Jewellery in the wild</h2>
+            <p>Follow <strong>@khushigems</strong> for everyday inspiration.</p>
+          </div>
+          <div class="instagram-marquee">
+            <div class="instagram-track" id="instagramTrack"></div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="#" class="instagram-link">
+              Follow us on Instagram
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 12: TRUST -->
+
+      <section class="trust-section">
+        <div class="container">
+          <div class="row g-3 g-lg-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="trust-card">
+                <div class="trust-icon">
+                  <i class="bi bi-award"></i>
+                </div>
+                <div>
+                  <h3>BIS Hallmarked</h3>
+                  <p>Certified gold & diamond</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="trust-card">
+                <div class="trust-icon">
+                  <i class="bi bi-lock"></i>
+                </div>
+
+                <div>
+                  <h3>Secure Payments</h3>
+                  <p>256-bit SSL encrypted</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="trust-card">
+                <div class="trust-icon">
+                  <i class="bi bi-box-seam"></i>
+                </div>
+                <div>
+                  <h3>Insured Shipping</h3>
+                  <p>Fully insured worldwide</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="trust-card">
+                <div class="trust-icon">
+                  <i class="bi bi-patch-check"></i>
+                </div>
+                <div>
+                  <h3>ISO Certified</h3>
+                  <p>Quality assured process</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 13: FOOTER -->
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="row gy-5">
+            <div class="col-12 col-lg-4">
+              <a href="#" class="footer-logo"> KHUSHI GEMS<span>.</span> </a>
+              <p class="footer-about">
+                Handcrafted gold, diamond, and Kundan Meena jewellery from the
+                heart of Jaipur since 2000. Three generations of artisans, one
+                promise of authenticity.
+              </p>
+
+              <div class="footer-social">
+                <a href="#" aria-label="Instagram">
+                  <i class="bi bi-instagram"></i>
+                </a>
+                <a href="#" aria-label="Facebook">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Pinterest">
+                  <i class="bi bi-pinterest"></i>
+                </a>
+                <a href="#" aria-label="WhatsApp">
+                  <i class="bi bi-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="footer-column">
+                <h5>SHOP</h5>
+                <ul>
+                  <li><a href="#">Necklaces</a></li>
+                  <li><a href="#">Earrings</a></li>
+                  <li><a href="#">Rings</a></li>
+                  <li><a href="#">Bangles</a></li>
+                  <li><a href="#">Bridal Edit</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="footer-column">
+                <h5>COMPANY</h5>
+                <ul>
+                  <li><a href="#">About Us</a></li>
+                  <li><a href="#">Our Story</a></li>
+                  <li><a href="#">Exhibitions</a></li>
+                  <li><a href="#">Careers</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="footer-column">
+                <h5>SUPPORT</h5>
+                <ul>
+                  <li><a href="#">Track Order</a></li>
+                  <li><a href="#">Shipping & Delivery</a></li>
+                  <li><a href="#">Returns & Exchanges</a></li>
+                  <li><a href="#">FAQs</a></li>
+                  <li><a href="#">Contact Us</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-2">
+              <div class="footer-column">
+                <h5>GET IN TOUCH</h5>
+
+                <div class="footer-contact">
+                  <a href="#">
+                    <i class="bi bi-geo-alt"></i>
+                    <span>Johari Bazar, Jaipur, Rajasthan</span>
+                  </a>
+                  <a href="tel:+911234567890">
+                    <i class="bi bi-telephone"></i>
+                    <span>+91 12345 67890</span>
+                  </a>
+                  <a href="mailto:hello@khushigemsjaipur.com">
+                    <i class="bi bi-envelope"></i>
+                    <span>hello@khushigemsjaipur.com</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom text-center">
+            <p>© 2026 Khushi Gems & Jewels. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <script src="./script/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
